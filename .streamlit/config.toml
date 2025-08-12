@@ -1,0 +1,17 @@
+[theme]
+primaryColor = "#2A7FF6"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F6FC"
+textColor = "#1A1A1A"
+font = "Inter"
+
+[server]
+port = 8501
+enableCORS = false
+enableXsrfProtection = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = true 
